@@ -18,8 +18,8 @@
     "db:migrate:qa": "wrangler d1 migrations apply DB --remote --env qa"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "wrangler": "4.151.0"
+    "typescript": "^7.1.2",
+    "wrangler": "4.177.0"
   },
   "overrides": {
     "undici": "7.30.1"
